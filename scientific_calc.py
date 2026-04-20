@@ -91,6 +91,11 @@ class ScientificCalculator:
 
     def tan(self, x):
         return math.tan(math.radians(x)) if self.angle_mode == "degree" else math.tan(x)
+    
+    def inverse(self, x):
+        if x == 0:
+            return "Error: cannot take inverse of zero"
+        return 1 / x
 
     def log(self, x):
         if x <= 0:
